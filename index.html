@@ -422,6 +422,37 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
   .cartao h4{margin-top:.4rem}
   .pausa .local{margin-left:0}
 }
+.cartao .desc{grid-column:2 / -1;margin:.3rem 0 0;max-width:none;font-family:"Poppins","Segoe UI",system-ui,sans-serif;font-size:.8rem;line-height:1.45;color:#5C4A70}
+@media (max-width:640px){.cartao .desc{grid-column:1}}
+/* bios */
+.nomes li.tem-bio{padding:.15rem 0 .4rem}
+.nome-bio{display:block;font-weight:600}
+.bio{display:block;max-width:36rem;margin:.1rem 0 0;font-family:"Poppins","Segoe UI",system-ui,sans-serif;font-size:.76rem;font-weight:400;line-height:1.45;color:#6B6477}
+.conf-linha.sem-rotulo .nomes{padding-left:0;margin:0}
+.agenda li,.agenda .cartao{max-width:none}
+.cartao.destaque{background:linear-gradient(135deg,#F4ECF9,#FCEFF6);border:1.5px solid var(--rosa);border-radius:1rem;padding:1rem 1.1rem;margin:.5rem 0}
+.cartao.destaque .tag{background:var(--roxo);color:#fff}
+.cartao.destaque h4{font-size:clamp(1.1rem,2.8vw,1.3rem);color:var(--roxo)}
+.cartao.destaque .confirmados{background:#fff;border-color:var(--rosa)}
+.cartao.destaque .conf-linha{font-size:.95rem;font-weight:600}
+.nomes li{font-weight:600}
+.nomes li:not(.tem-bio){padding:.15rem 0 .25rem}
+ol.agenda,.dia > h3,.dia > p.horario{max-width:none}
+.cartao h4,.cartao .desc{max-width:none}
+.bio{max-width:none}
+.bio{font-size:.7rem;line-height:1.4;color:#7A7387;font-style:italic;margin-top:.05rem}
+.nomes li.tem-bio{padding:.1rem 0 .3rem}
+.tem-bio details summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;-webkit-tap-highlight-color:transparent}
+.tem-bio details summary::-webkit-details-marker{display:none}
+.tem-bio details summary::marker{content:""}
+.tem-bio .nome-bio{display:inline}
+.seta{width:.5rem;height:.5rem;flex:none;border-right:2px solid var(--roxo-claro);border-bottom:2px solid var(--roxo-claro);transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+details[open] > summary .seta{transform:translateY(2px) rotate(-135deg)}
+.tem-bio summary:hover .nome-bio{color:var(--roxo)}
+.tem-bio summary:focus-visible{outline:2px solid var(--roxo-claro);outline-offset:3px;border-radius:4px}
+.tem-bio details .bio{margin-top:.25rem}
+.nome-link{color:inherit;text-decoration:underline;text-decoration-color:var(--roxo-claro);text-underline-offset:3px}
+.nome-link:hover{color:var(--roxo)}
 /* ---------- celular e tablet ---------- */
 @media (max-width:640px){
   table{max-width:none}
@@ -616,18 +647,26 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
   <h4>Saúde LGBTQIAPN+ e determinantes sociais: entre desigualdades, resistências e produção do cuidado</h4>
 </li>
 <li class="pausa cafe"><span class="hora"><span class="data">10/12</span>09h30–10h00</span><span class="pausa-txt"><span>Coffee break</span><span class="pausa-extra">Apresentação Banda do CAPS</span></span><span class="local">Corredor</span></li>
-<li class="grupo"><p class="grupo-rotulo">Atividades simultâneas <span class="hora"><span class="data">10/12</span>10h00–11h00</span></p>
+<li class="grupo"><p class="grupo-rotulo">Atividades simultâneas <span class="hora"><span class="data">10/12</span>10h00–11h30</span></p>
 <ol class="agenda">
-<li class="cartao">
+<li class="cartao destaque">
   <div class="cartao-topo"><span class="tag">Conferência de abertura</span><span class="hora"><span class="data">10/12</span>10h00–11h00</span><span class="local">Auditório</span></div>
   <h4>O SUS como espaço de resistência, cidadania e produção da vida</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Alícia Kruger</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Alícia Kruger</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Farmacêutica generalista, especialista em Farmácia Clínica e Hospitalar, Gestão das Políticas de IST/aids, hepatites virais e tuberculose, além de mestre em Saúde Coletiva, com ênfase em farmacoepidemiologia. Atualmente, é doutoranda em Medicina pela EPM-UNIFESP e acadêmica de Medicina pela Universidade Cidade de São Paulo. Atua como consultora nacional de projetos PROADI-SUS e consultora ad hoc do Conselho Federal de Farmácia, coordenando pautas relacionadas ao cuidado farmacêutico à população LGBTQIAPN+ e à prescrição farmacêutica de PrEP, PEP e TPT.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
-  <div class="cartao-topo"><span class="tag">Prática integrativa · CPIC</span><span class="hora"><span class="data">10/12</span>10h00–10h20</span><span class="local">Sala 1</span></div>
+  <div class="cartao-topo"><span class="tag">Prática integrativa · CPIC</span><span class="hora"><span class="data">10/12</span>10h00–10h30</span><span class="local">Sala 1</span></div>
   <h4>Dança Circular</h4>
+</li>
+<li class="cartao">
+  <div class="cartao-topo"><span class="tag">Escuta Cidadã</span><span class="hora"><span class="data">10/12</span>10h30–11h30</span><span class="local">Sala 3</span></div>
+  <h4>Escuta Cidadã: Defensoria Pública e Direitos LGBTQIAPN+</h4>
+  <p class="desc">Esclarecimento de dúvidas sobre a retificação de nome e/ou gênero, além dos direitos da população LGBTQIAPN+ no acesso à saúde e aos serviços da Defensoria Pública do Estado de Santa Catarina (DPESC)</p>
+  <div class="confirmados">
+    <div class="conf-linha sem-rotulo"><ul class="nomes"><li>Equipe Defensoria Pública</li></ul></div>
+  </div>
 </li>
 </ol></li>
 <li class="grupo"><p class="grupo-rotulo">Atividades simultâneas <span class="hora"><span class="data">10/12</span>11h00–12h30</span></p>
@@ -636,37 +675,37 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
   <div class="cartao-topo"><span class="tag">Painel 1</span><span class="hora"><span class="data">10/12</span>11h00–12h30</span><span class="local">Auditório</span></div>
   <h4>Determinantes sociais da saúde e produção das iniquidades em saúde LGBTQIAPN+</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li>Patrícia Way</li><li>Iago Castro</li><li>Erik Abade</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Patrícia Way</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Pesquisadora e coordenadora da pós-graduação lato sensu na ENSP/Fiocruz, atua na interface entre os determinantes sociais da saúde e a interseccionalidade de gênero, raça/etnia, idade, pessoas com deficiência, promovendo resistências, saberes e cuidados na saúde da população LGBTQIAPN+ no SUS.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Iago Castro</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Paraense, ativista, educador popular, enfermeiro e mestre em Enfermagem. É pesquisador nas áreas de saúde das populações LGBTQIA+, negras e povos tradicionais na Amazônia, além de Saúde Planetária e Climática.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
   <div class="cartao-topo"><span class="tag">Oficina</span><span class="hora"><span class="data">10/12</span>11h00–12h00</span><span class="local">Biblioteca</span></div>
   <h4>Oficina de Colagem</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Carmen Maria Olivera Müller</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Carmen Maria Olivera Müller</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Professora na Universidade Federal de Santa Catarina (UFSC). Pratica a colagem utilizando diferentes técnicas e materiais diversos como forma de expressão e recurso pedagógico.</span></details></li></ul></div>
   </div>
 </li>
 </ol></li>
 <li class="pausa"><span class="hora"><span class="data">10/12</span>12h30–13h30</span><span class="pausa-txt"><span>Almoço (livre)</span></span></li>
 <li class="cartao">
   <div class="cartao-topo"><span class="tag">Lançamento</span><span class="hora"><span class="data">10/12</span>13h30–14h00</span><span class="local">Auditório</span></div>
-  <h4>Redesignadas</h4>
+  <h4>Lançamento: Redesignadas</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Helena Moraes Cortes e MentalTrans</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Helena Moraes Cortes e MentalTrans</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Enfermeira, doutora em Ciências pela EEUSP e professora do Departamento de Enfermagem da Universidade Federal de Santa Catarina, Helena Cortes desenvolve atividades de ensino e pesquisa nas áreas de saúde mental, atenção psicossocial, direitos humanos e saúde da população trans. Coordena o Dossiê Redesignadas e o Projeto Trans Forma Forma Trans: Construção das Diretrizes de Formação em Saúde para a Atenção Integral à População Transgênero e Intersexo no SUS.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
   <div class="cartao-topo"><span class="tag">Conferência</span><span class="hora"><span class="data">10/12</span>14h00–15h00</span><span class="local">Auditório</span></div>
   <h4>O panorama das pesquisas em saúde LGBTQIAPN+ no Brasil e no mundo</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Rodrigo Moretti</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Rodrigo Moretti</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Professor titular do Departamento de Saúde Pública e vice-diretor do Centro de Ciências da Saúde (CCS) da Universidade Federal de Santa Catarina (UFSC). Cirurgião-dentista e sociólogo, possui livre-docência pela USP e doutorados pela USP e pela UFSC. Atua nas áreas de saúde coletiva, políticas públicas de saúde e atenção primária, liderando pesquisas e projetos voltados à diversidade, aos direitos humanos e à saúde da população LGBTI+, com destaque para pessoas trans e travestis.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
   <div class="cartao-topo"><span class="tag">Painel 2 · parte I</span><span class="hora"><span class="data">10/12</span>15h00–15h45</span><span class="local">Auditório</span></div>
   <h4>Resultados de pesquisa em saúde LGBTQIAPN+</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li>Helena Cortes</li><li>Zeno Carlos Tesser Júnior</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Helena Moraes Cortes</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Enfermeira, doutora em Ciências pela EEUSP e professora do Departamento de Enfermagem da Universidade Federal de Santa Catarina, Helena Cortes desenvolve atividades de ensino e pesquisa nas áreas de saúde mental, atenção psicossocial, direitos humanos e saúde da população trans. Coordena o Dossiê Redesignadas e o Projeto Trans Forma Forma Trans: Construção das Diretrizes de Formação em Saúde para a Atenção Integral à População Transgênero e Intersexo no SUS.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Zeno Carlos Tesser Júnior</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Cirurgião-dentista e possui dois doutorados pela UFSC, em Saúde Coletiva e em Odontologia. Desenvolve pesquisas em saúde LGBTQIAPN+ desde o início de sua trajetória acadêmica, com estudos sobre saúde, capital social e promoção da saúde em associações LGBTQIA+. É um dos principais pesquisadores do Transbucal Floripa, que investiga a saúde bucal da população trans e as barreiras de acesso aos serviços odontológicos.</span></details></li></ul></div>
   </div>
 </li>
 <li class="pausa cafe"><span class="hora"><span class="data">10/12</span>15h45–16h15</span><span class="pausa-txt"><span>Coffee break</span></span></li>
@@ -674,11 +713,11 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
   <div class="cartao-topo"><span class="tag">Painel 2 · parte II</span><span class="hora"><span class="data">10/12</span>16h15–17h15</span><span class="local">Auditório</span></div>
   <h4>Resultados de pesquisa em saúde LGBTQIAPN+</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li>Marina Sanes</li><li>João Smania</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio"><a class="nome-link" href="https://www.escavador.com/sobre/4882330/marina-da-silva-sanes" target="_blank" rel="noopener">Marina da Silva Sanes</a></span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Enfermeira de Família e Comunidade, doutora em Enfermagem (UFSC) e trabalhadora da Secretaria Municipal de Saúde de Florianópolis. Atuante na Atenção Primária e no controle social como vice-presidente do Conselho Municipal de Direitos LGBT, coordena o projeto SITUA (Situação de Saúde da População LGBTQIAPN+ em Florianópolis).</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">João Smania</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Médico de Família e Comunidade e preceptor da Residência Médica em Medicina de Família e Comunidade na Escola de Saúde Pública da Secretaria Municipal de Florianópolis (ESP-Floripa). É mestre em Saúde Mental e Atenção Psicossocial pela Universidade Federal de Santa Catarina (UFSC), onde integra o grupo de pesquisa MentalTrans, voltado a pesquisas, tecnologias e inovação em Enfermagem Psiquiátrica, Atenção Psicossocial e Transgeneridades.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
-  <div class="cartao-topo"><span class="tag">Prática integrativa · CPIC</span><span class="hora"><span class="data">10/12</span>17h15–17h30</span><span class="local">Sala 1</span></div>
+  <div class="cartao-topo"><span class="tag">Prática integrativa · CPIC</span><span class="hora"><span class="data">10/12</span>17h15–17h30</span><span class="local">Auditório</span></div>
   <h4>Meditação</h4>
 </li>
 <li class="cartao">
@@ -706,25 +745,24 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
 <li class="grupo"><p class="grupo-rotulo">Atividades simultâneas <span class="hora"><span class="data">11/12</span>08h30–10h00</span></p>
 <ol class="agenda">
 <li class="cartao">
-  <div class="cartao-topo"><span class="tag">Painel 3</span><span class="hora"><span class="data">11/12</span>08h30–10h00</span><span class="local">Sala 1</span></div>
+  <div class="cartao-topo"><span class="tag">Painel 3</span><span class="hora"><span class="data">11/12</span>08h30–10h00</span><span class="local">Sala 3</span></div>
   <h4>Saberes, experiências e práticas de cuidado no SUS</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li>Ale Mujica</li><li>Marcello Lucena</li><li>Erik Abade</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Ale Mujica</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Ativista, pesquisadore, tradutor, médico e psicanalista. Mestre e doutore em Saúde Coletiva pela UFSC, é pós-doutorande no Interdisciplinar em Ciências Humanas (UFSC). Sua pesquisa envolve temas como saúde, gênero e sexualidades, saúde sexual e (não) reprodutiva, corponormatividade, gordofobia/gordoodio, colonialidade, racismo e políticas públicas. Também integra o Laboratório Afinidades, do Centro Interdisciplinar de Estudos sobre a Infância (CIEN). É idealizador do Juntes Coletiva: saúde sexual e (não) reprodutiva para todes!, integra o IBRAT e a Marcha Trans Floripa, entre outros espaços.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Marcello Lucena</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Médico de Família e Comunidade, mestre em Saúde Coletiva e atua na Estratégia de Saúde da Família e na Atenção Primária à Saúde da cidade de São Paulo, além de integrar o Coletivo Feminista Sexualidade e Saúde. Compõe a diretoria da Associação Brasileira Profissional pela Saúde Integral de Pessoas Travestis, Transexuais e Intersexo (ABRASITTI) e a coordenação do Grupo de Trabalho em Gênero, Sexualidade, Diversidade e Direitos da Sociedade Brasileira de Medicina de Família e Comunidade. Também possui representações nos Comitês Técnicos Municipal e Nacional de Saúde LGBTIA+.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
   <div class="cartao-topo"><span class="tag">Painel 4</span><span class="hora"><span class="data">11/12</span>08h30–10h00</span><span class="local">Auditório</span></div>
   <h4>Necessidades de cuidado LGBTQIAPN+ específicas?</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li>Rita Borret</li><li>Rodrigo Moretti</li><li>Ana Amorim</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Rita Borret</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Mulher cisgênero, preta e lésbica, médica de Família e Comunidade, mestra em Atenção Primária à Saúde e doutora em Saúde Pública. Atua como consultora da ONG Criola no projeto Saúde das Mulheres Negras Cis e Trans e coordena o Projeto Arco-Íris, voltado à promoção do cuidado integral à população LGBTQIAPN+.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Rodrigo Moretti</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Professor titular do Departamento de Saúde Pública e vice-diretor do Centro de Ciências da Saúde (CCS) da Universidade Federal de Santa Catarina (UFSC). Cirurgião-dentista e sociólogo, possui livre-docência pela USP e doutorados pela USP e pela UFSC. Atua nas áreas de saúde coletiva, políticas públicas de saúde e atenção primária, liderando pesquisas e projetos voltados à diversidade, aos direitos humanos e à saúde da população LGBTI+, com destaque para pessoas trans e travestis.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Ana Amorim</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Médica de Família e Comunidade, mestre em Ciências pela USP, pesquisadora da FMUSP e presidente da ABRASITTI, Ana Paula possui uma trajetória dedicada à saúde da população LGBTQIA+, gênero, sexualidade e direitos humanos.</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
-  <div class="cartao-topo"><span class="tag">Painel 5</span><span class="hora"><span class="data">11/12</span>08h30–10h00</span><span class="local">Sala 2</span></div>
+  <div class="cartao-topo"><span class="tag">Painel 5</span><span class="hora"><span class="data">11/12</span>08h30–10h00</span><span class="local">Sala 4</span></div>
   <h4>Movimento social, saúde, trabalho e cidadania</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Mirê Chagas</li></ul></div>
-    <p class="conf-aviso">Outros participantes em processo de confirmação</p>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrantes:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Mirê Chagas</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Uma mulher trans, negra e do Axé, assistente social formada pela UFSC e graduada em Secretariado Executivo pela UFSC. É pesquisadora e ativista pelos Direitos Humanos, além de contribuir para a construção do Comitê Técnico de Saúde da População Negra de Florianópolis. Também é uma das lideranças do movimento de Cotas Trans na UFSC, junto à Rede Trans UFSC. Já atuou em projetos de pesquisa, como o Travessia 2.0, vinculado à Rede Trans Brasil e ao Trans Bucal Brasil. Possui trajetória política em Florianópolis e em Santa Catarina, sendo a mulher trans mais votada da história de Florianópolis nas eleições municipais de 2024.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Lirous K’yo Fonseca Ávila</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Assistente social formada pela UFSC (Universidade Federal de Santa Catarina), DJ e produtora de festas e eventos e produtora musical. É coordenadora da ADEH desde 2013, associação fundada em 1993 que acolhe vítimas de violências em Florianópolis e exerce um papel fundamental na promoção da cidadania de mulheres cis e da comunidade LGBTQIAPN+. Também atua como Deputada Federal Suplente desde 2022 por Santa Catarina e Vereadora Suplente por Florianópolis. Seu trabalho é reconhecido nacionalmente pelos diversos prêmios recebidos por suas contribuições sociais pelo estado de Santa Catarina.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Lino Gabriel Nascimento dos Santos</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Doutor e mestre em Antropologia Social pela Universidade Federal de Santa Catarina (UFSC) e docente nos cursos de Moda, Vestuário e Modelagem do Instituto Federal de Santa Catarina (IFSC). Idealizador do laboratório Afrodite (UFSC), pesquisa as interseções entre gênero, raça, sexualidades, anticolonialismo e moda a partir de uma perspectiva afrotransfeminista. Em 2025, defendeu a tese de doutorado intitulada Tramas da cisgeneridade: uma etnografia afrotransfeminista sobre modas, rolês e políticas.</span></details></li><li class="tem-bio"><details><summary><span class="nome-bio">Guilhermina Cunha Salasário (Mudiá)</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Bibliotecária documentalista, pesquisadora e ativista pelos direitos das pessoas LGBT+ em Florianópolis (SC). Cofundadora e coordenadora da Mudiá – Coletiva Visibilidade Lésbica e integrante da Rede Lésbi Brasil, atua na articulação política, cultural e de preservação da memória da comunidade. Nos espaços de controle social da capital catarinense, representa o segmento LGBT+ no Conselho Municipal de Direitos LGBT e no Conselho Municipal de Política Cultural de Florianópolis.</span></details></li></ul></div>
   </div>
 </li>
 </ol></li>
@@ -755,7 +793,7 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
   <div class="cartao-topo"><span class="tag">Oficina</span><span class="hora"><span class="data">11/12</span>10h30–12h00</span><span class="local">Biblioteca</span></div>
   <h4>Subjetividade entre as mãos: a argila e sua potência sensível</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Adriana Cardoso</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Adriana Cardoso</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Ceramista, professora de cerâmica e fundadora do Numa Ateliê. Estudante de Psicologia, integra o fazer artesanal e o olhar para o cuidado humano, conduzindo aulas que exploram a criatividade, a presença e o bem-estar através do contato com o barro.</span></details></li></ul></div>
   </div>
 </li>
 </ol></li>
@@ -764,7 +802,7 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
   <div class="cartao-topo"><span class="tag">Conferência de encerramento</span><span class="hora"><span class="data">11/12</span>14h00–15h30</span><span class="local">Auditório</span></div>
   <h4>PAES Pop Trans</h4>
   <div class="confirmados">
-    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li>Flávia Bonsucesso Teixeira</li></ul></div>
+    <div class="conf-linha"><span class="conf-rotulo">Palestrante:</span><ul class="nomes"><li class="tem-bio"><details><summary><span class="nome-bio">Flávia Bonsucesso Teixeira</span><span class="seta" aria-hidden="true"></span></summary><span class="bio">Professora associada da Faculdade de Medicina da Universidade Federal de Uberlândia (UFU) e pesquisadora em saúde coletiva, gênero e sexualidade. Terapeuta ocupacional (UFMG), mestre em Educação pela UFU e doutora em Ciências Sociais pela Unicamp, com pós-doutorados pela Università degli Studi di Milano e pelo PAGU/Unicamp. Coordenou por 16 anos o Centro de Referência em Atenção Integral para Saúde Transespecífica (CRAIST/HC-UFU) e integra o GT Saúde da População LGBTQI+ da Abrasco. Desde 2023, é Diretora de Programa na Secretaria de Atenção Especializada à Saúde (SAES) do Ministério da Saúde, coordenando a reformulação da política nacional de atenção à saúde da população trans no SUS (PAES Pop Trans).</span></details></li></ul></div>
   </div>
 </li>
 <li class="cartao">
@@ -795,7 +833,7 @@ ol.agenda{margin-top:.6rem;max-width:46rem}
         <ul class="blocos">
           <li>
             <h4>Tenda do Cuidado</h4>
-            <p>Práticas integrativas e complementares em saúde, como auriculoterapia e ventosaterapia, com o CPIC da Secretaria Municipal de Saúde de Florianópolis. Disponível somente no dia 10 de dezembro (Dia 1).</p>
+            <p>Práticas integrativas e complementares em saúde, como auriculoterapia e ventosaterapia, com o CPIC da Secretaria Municipal de Saúde de Florianópolis. Disponível somente no dia 10 de dezembro (Dia 1), nos Consultórios Simulados.</p>
           </li>
           <li>
             <h4>Mostra Cultural</h4>
